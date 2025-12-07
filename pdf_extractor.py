@@ -139,7 +139,7 @@ def predict_gender_from_prenom(prenom: str) -> str:
     return ""
 
 # -----------------------------
-# Table extraction (version-safe)
+# Table extraction 
 # -----------------------------
 LATTICE_SETTINGS = {"vertical_strategy": "lines", "horizontal_strategy": "lines"}
 STREAM_SETTINGS  = {"vertical_strategy": "text",  "horizontal_strategy": "text"}
